@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW Parts - متجر قطع غيار بي إم دبليو</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/BMW.svg/1200px-BMW.svg.png" alt="BMW Logo">
+                <span>BMW Parts</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="#featured">القطع المميزة</a></li>
+                <li><a href="about.html">عن المتجر</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <a href="#"><i class="fas fa-user"></i></a>
+                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- الهيرو -->
+    <header class="hero" style="background-image: url('https://www.bmw-m.com/content/dam/bmw/marketBMW_M/common/topics/magazine-article-pool/2020/bmw-m4-coupe/bmw-m4-coupe-sp-desktop.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>BMW M4 2023 - قطع غيار أصلية</h1>
+                <p>أفضل قطع غيار أصلية لسيارات BMW بأسعار تنافسية</p>
+                <a href="#featured" class="btn">تصفح القطع</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- القطع المميزة -->
+    <section id="featured" class="featured-products">
+        <div class="container">
+            <h2 class="section-title">قطع BMW M4 المميزة</h2>
+            <div class="products-grid" id="featured-products">
+                <!-- سيتم ملؤها بواسطة JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- جميع القطع -->
+    <section class="all-products">
+        <div class="container">
+            <h2 class="section-title">جميع قطع الغيار</h2>
+            <div class="filter-section">
+                <select id="model-filter">
+                    <option value="all">جميع الموديلات</option>
+                    <option value="m4">M4</option>
+                    <option value="m5">M5</option>
+                    <option value="x5">X5</option>
+                    <option value="x6">X6</option>
+                    <option value="320i">320i</option>
+                </select>
+                <select id="category-filter">
+                    <option value="all">جميع الأقسام</option>
+                    <option value="engine">المحرك</option>
+                    <option value="exterior">الخارجية</option>
+                    <option value="interior">الداخلية</option>
+                    <option value="electronics">الكهربائيات</option>
+                </select>
+            </div>
+            <div class="products-grid" id="all-products">
+                <!-- سيتم ملؤها بواسطة JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- فوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>عن المتجر</h3>
+                    <p>متخصصون في توفير قطع غيار BMW الأصلية منذ 2010. نقدم ضمان على جميع القطع لمدة عام.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="#featured">القطع المميزة</a></li>
+                        <li><a href="about.html">عن المتجر</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>وسائل التواصل</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +966 50 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> info@bmw-parts.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 BMW Parts. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js1.js"></script>
+    <script src="js.js"></script>
+</body>
+</html>
